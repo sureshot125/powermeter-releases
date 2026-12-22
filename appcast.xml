@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PowerMeter</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Mon, 21 Dec 2026 21:47:02 -0600</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://sureshot125.github.io/powermeter-releases/PowerMeter-0.4.0.zip" length="3609249" type="application/octet-stream" sparkle:edSignature="8GOf8aVdAQRmNzVKd+Zm+DxqIERhx5jI+HHXLLT2UeKAstnd5nqZ7/EgIyZwv8THQjAW99qohNaNmaG2Hlb+Bw=="/>
+        </item>
+    </channel>
+</rss>
